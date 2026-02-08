@@ -1,0 +1,43 @@
+name: untitled
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase paketlerin (Burasi dogruydu)
+  firebase_core: ^2.24.2
+  firebase_database: ^10.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # --- DÜZELTME BURADA ---
+  # Bunlar "dev_dependencies" hizasından 2 boşluk içeride olmalı!
+  flutter_launcher_icons: "^0.13.1"
+  flutter_lints: ^2.0.0
+
+# --- EKSİK OLAN KISIM BURASIYDI ---
+# Bunu en alta, en sola yaslı şekilde eklemelisin.
+flutter_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icon.png"  # Resmin assets klasöründe icon.png adıyla olduğundan emin ol!
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # Eğer resim yüklenmezse burayı açman gerekebilir ama
+  # flutter_launcher_icons için assets kısmını buraya yazmana gerek yok.
+  # assets:
+  #   - assets/
